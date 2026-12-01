@@ -1,0 +1,39 @@
+    Program 15: Generate Notes on Multilayer Perceptron (MLP)
+
+Aim: To generate notes on Multilayer Perceptron (MLP) using an appropriate AI prompt.
+
+Description:
+
+Multilayer Perceptron (MLP) is a type of artificial neural network consisting of an input layer, one or more hidden layers and an output layer. It is used for classification and regression tasks.
+
+Main Topics:
+
+* Architecture: MLP consists of input, hidden and output layers. Information flows from input to output.
+
+* Activation Functions: ReLU, Sigmoid and Tanh are used to introduce non-linearity.
+
+* Forward Propagation: Input data passes through layers to produce output.
+
+* Loss Functions: MSE is used for regression and Cross-Entropy for classification.
+
+* Backpropagation: Calculates errors and gradients to update weights.
+
+* Weight Updates: Gradient Descent updates weights using the learning rate.
+
+* Vanishing/Exploding Gradients: Problems that affect neural network training. ReLU and Batch Normalization help reduce them.
+
+* Regularization: L1, L2, Dropout and Early Stopping prevent overfitting.
+
+* Hyperparameters: Number of layers, neurons, learning rate, batch size and epochs.
+
+* Practical Considerations: Data scaling, train-test splitting and monitoring overfitting.
+
+* Universal Approximation Theorem: MLP with one hidden layer can approximate any continuous function under suitable conditions.
+
+Result: Generated comprehensive notes on Multilayer Perceptron (MLP) using an appropriate AI prompt.
+
+
+
+
+
+ 

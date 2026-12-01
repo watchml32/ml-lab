@@ -1,0 +1,43 @@
+Program 16: Summarize an ML/DL Research Paper
+
+Aim: To summarize a Machine Learning or Deep Learning research paper using an appropriate AI prompt.
+
+Description:
+
+A research paper summary provides a clear and structured explanation of the paper's objectives, methods, experiments and results. AI tools can be used to summarize research papers easily.
+
+Main Sections:
+
+* Paper Title and Authors: Identify the title and authors of the research paper.
+
+* Problem Statement: Explain the problem addressed and its importance.
+
+* Related Work: Explain previous research and approaches.
+
+* Proposed Method: Describe the model, algorithm, architecture, training details and key innovations.
+
+* Experiments: Explain datasets, evaluation metrics, comparisons and main results.
+
+* Ablation Studies: Explain the components tested independently.
+
+* Limitations: Mention the limitations of the research paper.
+
+* Key Takeaways: Summarize 3–5 important contributions.
+
+* My Assessment: Explain the strengths, weaknesses and possible future improvements.
+
+Procedure:
+
+* Copy the appropriate AI prompt.
+
+* Enter the research paper title and authors.
+
+* Paste the abstract or full research paper.
+
+* Submit the prompt to an AI tool.
+
+* Review and save the generated summary.
+
+Result: Successfully summarized an ML/DL research paper using an appropriate AI prompt.
+
+These answers are simplified, organized and suitable for writing in your practical record or exam.
