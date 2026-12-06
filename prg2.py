@@ -3,7 +3,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression 
 from sklearn.impute import SimpleImputer 
 from sklearn.metrics import mean_squared_error, r2_score 
-data = pd.read_csv(r"C:\Users\ASUS\OneDrive\Desktop\ML Lab\auto-mpg.csv")  
+data = pd.read_csv("auto-mpg2.csv")  
 data['horsepower'] = pd.to_numeric(data['horsepower'], errors='coerce') 
 data[['horsepower']] = SimpleImputer(strategy='mean').fit_transform(data[['horsepower']])  
 X = data[['cylinders', 'displacement', 'horsepower', 'weight', 'acceleration', 'model-year']] 
