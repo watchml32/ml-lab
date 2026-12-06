@@ -2,8 +2,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score, precision_score
-data = pd.read_csv(
-    r"C:\Users\ASUS\OneDrive\Desktop\ML Lab\Bank Customer dataset.csv"
+data = pd.read_csv("Bank Customer dataset5.csv"
 )
 data = data.drop(
     ["Customer ID", "Name", "Surname", "Date Joined"], axis=1
