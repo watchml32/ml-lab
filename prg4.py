@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
-df = pd.read_csv(r"C:\Users\ASUS\OneDrive\Desktop\ML Lab\glass.csv")
+df = pd.read_csv("glass4.csv")
 X = df.drop("Type", axis=1)
 y = df["Type"]
 X_train, X_test, y_train, y_test = train_test_split(
