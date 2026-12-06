@@ -1,7 +1,7 @@
 import pandas as pd 
 from sklearn.impute import SimpleImputer 
 from sklearn.preprocessing import MinMaxScaler  
-data = pd.read_csv(r"C:\Users\ASUS\OneDrive\Desktop\ML Lab\diabetes.csv") 
+data = pd.read_csv("diabetes1.csv") 
 data[data.columns] = SimpleImputer(strategy="mean").fit_transform(data) 
 data = pd.get_dummies(data) 
 data[data.columns] = MinMaxScaler().fit_transform(data) 
